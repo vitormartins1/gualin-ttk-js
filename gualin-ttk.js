@@ -10,7 +10,7 @@
 function separarSilabas(palavra) {
   const s = palavra.toLowerCase();
   const vogal = /[aeiouáéíóúâêôãõü]/;
-  const digrafos = ["nh", "lh", "ch"]; // não se separam
+  const digrafos = ["nh", "lh", "ch", "gu", "qu"]; // não se separam
   const onsetPermitido = [
     "br", "cr", "dr", "fr", "gr", "pr", "tr", "vr",
     "bl", "cl", "fl", "gl", "pl"
