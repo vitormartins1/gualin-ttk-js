@@ -1,6 +1,16 @@
-# Gualin TTK
+# Gualin do TTK – Separador Silábico Invertido
 
-Gualin TTK é um pequeno utilitário em JavaScript inspirado na linguagem fictícia usada em vídeos do TTK, onde uma palavra é "embaralhada" ao inverter a ordem das sílabas. O foco deste projeto é dividir as palavras corretamente em sílabas segundo regras do português brasileiro e, em seguida, aplicar a transformação.
+A **Gualin do TTK** é um dialeto urbano originado no bairro do **Catete (RJ)**, também chamado de "língua do KTT" ou "língua do TTK". Segundo registros culturais e pesquisas linguísticas, esse dialeto surgiu durante a ditadura militar brasileira como uma forma de comunicação criptografada entre moradores dos bairros **Catete, Glória e Lapa** (o chamado "triângulo KGL"). A técnica principal consiste em inverter a ordem das sílabas das palavras, criando um código de fala de difícil compreensão para quem não conhecia a regra.
+
+O nome **TTK** deriva diretamente da inversão da palavra **Catete** ("Catete" → "Teteca" → "TTK"), representando uma identidade local forte e simbólica.
+
+Com o passar das décadas, a Gualin evoluiu além de sua origem de resistência e se tornou parte ativa da cultura urbana carioca, especialmente no **rap** e entre jovens da região central do Rio. Artistas como **Filipe Ret**, por exemplo, utilizaram a Gualin em músicas como *Gonê* e homenagearam o dialeto no projeto **Tributo ao TTK**, produzido pela Amazon Music.
+
+Este repositório contém uma implementação em **JavaScript puro** que:
+
+* Realiza a **separação silábica correta** seguindo regras do português brasileiro.
+* Aplica a transformação da **Gualin do TTK**, invertendo as sílabas da palavra.
+* Permite uso via **CLI no Node.js**, aceitando múltiplas palavras e modo debug.
 
 ---
 
@@ -91,6 +101,18 @@ Atualmente o projeto contém apenas um arquivo:
 ├── gualin-ttk.js  # Código principal
 └── README.md      # Documentação
 ```
+
+---
+
+📚 Referências
+
+- politize.com.br — https://www.politize.com.br/gualin-do-ttk/
+
+- agenciauva.net — https://agenciauva.net/2023/03/24/gualin-do-ttk-a-lingua-criada-dentro-do-rio-de-janeiro/
+
+- portalrapmais.com — https://portalrapmais.com/2018/filipe-ret-lanca-videoclipe-para-gone-assista/
+
+- polifoniaperiferica.com.br — https://www.polifoniaperiferica.com.br/2021/08/18/filipe-ret-lanca-tributo-ao-ttk/
 
 ---
 
